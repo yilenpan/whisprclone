@@ -1,0 +1,9 @@
+openai-whisper
+sounddevice
+numpy
+transformers
+accelerate
+torch
+scipy
+bitsandbytes
+librosa
